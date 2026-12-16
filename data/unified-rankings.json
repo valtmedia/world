@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T02:58:52.498231+00:00",
+  "updatedAt": "2026-12-16T18:04:59.473585+00:00",
   "currency": "USD",
   "sourceStatus": "ok",
   "sourceErrors": [],
@@ -36,7 +36,7 @@
       "symbol": "DEU",
       "category": "country",
       "metricLabel": "Nominal GDP",
-      "valueUsd": 5050922925047,
+      "valueUsd": 5118495916655,
       "region": "Country",
       "notes": "World Bank latest annual GDP, 2025"
     },
@@ -54,7 +54,7 @@
       "symbol": "GBR",
       "category": "country",
       "metricLabel": "Nominal GDP",
-      "valueUsd": 4002587541846,
+      "valueUsd": 4008819486937,
       "region": "Country",
       "notes": "World Bank latest annual GDP, 2025"
     },
@@ -63,7 +63,7 @@
       "symbol": "IND",
       "category": "country",
       "metricLabel": "Nominal GDP",
-      "valueUsd": 3956067115772,
+      "valueUsd": 3908963178796,
       "region": "Country",
       "notes": "World Bank latest annual GDP, 2025"
     },
@@ -72,7 +72,7 @@
       "symbol": "FRA",
       "category": "country",
       "metricLabel": "Nominal GDP",
-      "valueUsd": 3366315927447,
+      "valueUsd": 3379842729587,
       "region": "Country",
       "notes": "World Bank latest annual GDP, 2025"
     },
@@ -108,7 +108,7 @@
       "symbol": "ITA",
       "category": "country",
       "metricLabel": "Nominal GDP",
-      "valueUsd": 2551556954100,
+      "valueUsd": 2559414630840,
       "region": "Country",
       "notes": "World Bank latest annual GDP, 2025"
     },
@@ -117,7 +117,7 @@
       "symbol": "CAN",
       "category": "country",
       "metricLabel": "Nominal GDP",
-      "valueUsd": 2319899772426,
+      "valueUsd": 2321181506742,
       "region": "Country",
       "notes": "World Bank latest annual GDP, 2025"
     },
@@ -153,7 +153,7 @@
       "symbol": "ESP",
       "category": "country",
       "metricLabel": "Nominal GDP",
-      "valueUsd": 1906453309986,
+      "valueUsd": 1909685061758,
       "region": "Country",
       "notes": "World Bank latest annual GDP, 2025"
     },
@@ -171,7 +171,7 @@
       "symbol": "KOR",
       "category": "country",
       "metricLabel": "Nominal GDP",
-      "valueUsd": 1872374961553,
+      "valueUsd": 1881747723984,
       "region": "Country",
       "notes": "World Bank latest annual GDP, 2025"
     },
@@ -180,7 +180,7 @@
       "symbol": "MEX",
       "category": "country",
       "metricLabel": "Nominal GDP",
-      "valueUsd": 1832641364776,
+      "valueUsd": 1835039399230,
       "region": "Country",
       "notes": "World Bank latest annual GDP, 2025"
     },
@@ -189,7 +189,7 @@
       "symbol": "AUS",
       "category": "country",
       "metricLabel": "Nominal GDP",
-      "valueUsd": 1798518933689,
+      "valueUsd": 1804898443664,
       "region": "Country",
       "notes": "World Bank latest annual GDP, 2025"
     },
@@ -207,7 +207,7 @@
       "symbol": "TUR",
       "category": "country",
       "metricLabel": "Nominal GDP",
-      "valueUsd": 1597293229287,
+      "valueUsd": 1602859554620,
       "region": "Country",
       "notes": "World Bank latest annual GDP, 2025"
     },
@@ -216,7 +216,7 @@
       "symbol": "IDN",
       "category": "country",
       "metricLabel": "Nominal GDP",
-      "valueUsd": 1445642584164,
+      "valueUsd": 1445642584145,
       "region": "Country",
       "notes": "World Bank latest annual GDP, 2025"
     },
@@ -225,7 +225,7 @@
       "symbol": "NLD",
       "category": "country",
       "metricLabel": "Nominal GDP",
-      "valueUsd": 1332767651100,
+      "valueUsd": 1322734530825,
       "region": "Country",
       "notes": "World Bank latest annual GDP, 2025"
     },
@@ -243,7 +243,7 @@
       "symbol": "SAU",
       "category": "country",
       "metricLabel": "Nominal GDP",
-      "valueUsd": 1276942933333,
+      "valueUsd": 1273554666667,
       "region": "Country",
       "notes": "World Bank latest annual GDP, 2025"
     },
@@ -261,7 +261,7 @@
       "symbol": "POL",
       "category": "country",
       "metricLabel": "Nominal GDP",
-      "valueUsd": 1035491784197,
+      "valueUsd": 1041178199053,
       "region": "Country",
       "notes": "World Bank latest annual GDP, 2025"
     },
@@ -275,15 +275,6 @@
       "notes": "Public company valuation"
     },
     {
-      "name": "Bitcoin",
-      "symbol": "BTC",
-      "category": "asset",
-      "metricLabel": "Market cap",
-      "valueUsd": 901619388527,
-      "region": "Global",
-      "notes": "CoinGecko crypto market cap"
-    },
-    {
       "name": "TSMC",
       "symbol": "TSM",
       "category": "company",
@@ -291,6 +282,15 @@
       "valueUsd": 890000000000,
       "region": "Taiwan",
       "notes": "Public company valuation"
+    },
+    {
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "category": "asset",
+      "metricLabel": "Market cap",
+      "valueUsd": 858231512898,
+      "region": "Global",
+      "notes": "CoinGecko crypto market cap"
     },
     {
       "name": "Eli Lilly",
@@ -320,15 +320,6 @@
       "notes": "World Bank latest annual GDP, 2025"
     },
     {
-      "name": "Ireland",
-      "symbol": "IRL",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 721701359046,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
       "name": "Tesla",
       "symbol": "TSLA",
       "category": "company",
@@ -342,7 +333,16 @@
       "symbol": "ARG",
       "category": "country",
       "metricLabel": "Nominal GDP",
-      "valueUsd": 683097891619,
+      "valueUsd": 685206867644,
+      "region": "Country",
+      "notes": "World Bank latest annual GDP, 2025"
+    },
+    {
+      "name": "Ireland",
+      "symbol": "IRL",
+      "category": "country",
+      "metricLabel": "Nominal GDP",
+      "valueUsd": 680748080792,
       "region": "Country",
       "notes": "World Bank latest annual GDP, 2025"
     },
@@ -351,7 +351,7 @@
       "symbol": "SWE",
       "category": "country",
       "metricLabel": "Nominal GDP",
-      "valueUsd": 668998664082,
+      "valueUsd": 676540484618,
       "region": "Country",
       "notes": "World Bank latest annual GDP, 2025"
     },
@@ -369,7 +369,16 @@
       "symbol": "ISR",
       "category": "country",
       "metricLabel": "Nominal GDP",
-      "valueUsd": 610777842874,
+      "valueUsd": 616594871569,
+      "region": "Country",
+      "notes": "World Bank latest annual GDP, 2025"
+    },
+    {
+      "name": "United Arab Emirates",
+      "symbol": "ARE",
+      "category": "country",
+      "metricLabel": "Nominal GDP",
+      "valueUsd": 614398363861,
       "region": "Country",
       "notes": "World Bank latest annual GDP, 2025"
     },
@@ -387,7 +396,7 @@
       "symbol": "AUT",
       "category": "country",
       "metricLabel": "Nominal GDP",
-      "valueUsd": 579470021095,
+      "valueUsd": 585552838971,
       "region": "Country",
       "notes": "World Bank latest annual GDP, 2025"
     },
@@ -396,7 +405,7 @@
       "symbol": "THA",
       "category": "country",
       "metricLabel": "Nominal GDP",
-      "valueUsd": 577009981112,
+      "valueUsd": 576949980155,
       "region": "Country",
       "notes": "World Bank latest annual GDP, 2025"
     },
@@ -408,15 +417,6 @@
       "valueUsd": 560000000000,
       "region": "United States",
       "notes": "Public company valuation"
-    },
-    {
-      "name": "United Arab Emirates",
-      "symbol": "ARE",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 552324919096,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2024"
     },
     {
       "name": "Visa",
@@ -450,7 +450,7 @@
       "symbol": "VNM",
       "category": "country",
       "metricLabel": "Nominal GDP",
-      "valueUsd": 514697215165,
+      "valueUsd": 514697215172,
       "region": "Country",
       "notes": "World Bank latest annual GDP, 2025"
     },
@@ -477,7 +477,7 @@
       "symbol": "PHL",
       "category": "country",
       "metricLabel": "Nominal GDP",
-      "valueUsd": 487086123720,
+      "valueUsd": 487086127339,
       "region": "Country",
       "notes": "World Bank latest annual GDP, 2025"
     },
@@ -486,7 +486,7 @@
       "symbol": "MYS",
       "category": "country",
       "metricLabel": "Nominal GDP",
-      "valueUsd": 472193128645,
+      "valueUsd": 472730756807,
       "region": "Country",
       "notes": "World Bank latest annual GDP, 2025"
     },
@@ -495,7 +495,7 @@
       "symbol": "DNK",
       "category": "country",
       "metricLabel": "Nominal GDP",
-      "valueUsd": 462526660468,
+      "valueUsd": 470948359667,
       "region": "Country",
       "notes": "World Bank latest annual GDP, 2025"
     },
@@ -504,7 +504,7 @@
       "symbol": "COL",
       "category": "country",
       "metricLabel": "Nominal GDP",
-      "valueUsd": 457410034203,
+      "valueUsd": 457095462916,
       "region": "Country",
       "notes": "World Bank latest annual GDP, 2025"
     },
@@ -527,6 +527,24 @@
       "notes": "Public company valuation"
     },
     {
+      "name": "South Africa",
+      "symbol": "ZAF",
+      "category": "country",
+      "metricLabel": "Nominal GDP",
+      "valueUsd": 449658292724,
+      "region": "Country",
+      "notes": "World Bank latest annual GDP, 2025"
+    },
+    {
+      "name": "Romania",
+      "symbol": "ROU",
+      "category": "country",
+      "metricLabel": "Nominal GDP",
+      "valueUsd": 431700170005,
+      "region": "Country",
+      "notes": "World Bank latest annual GDP, 2025"
+    },
+    {
       "name": "Oracle",
       "symbol": "ORCL",
       "category": "company",
@@ -534,24 +552,6 @@
       "valueUsd": 430000000000,
       "region": "United States",
       "notes": "Public company valuation"
-    },
-    {
-      "name": "Romania",
-      "symbol": "ROU",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 428677977855,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
-      "name": "South Africa",
-      "symbol": "ZAF",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 427184325997,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
     },
     {
       "name": "ASML",
@@ -567,7 +567,7 @@
       "symbol": "PAK",
       "category": "country",
       "metricLabel": "Nominal GDP",
-      "valueUsd": 407307214476,
+      "valueUsd": 408629049469,
       "region": "Country",
       "notes": "World Bank latest annual GDP, 2025"
     },
@@ -621,7 +621,7 @@
       "symbol": "EGY",
       "category": "country",
       "metricLabel": "Nominal GDP",
-      "valueUsd": 365254630180,
+      "valueUsd": 365254631391,
       "region": "Country",
       "notes": "World Bank latest annual GDP, 2025"
     },
@@ -648,7 +648,7 @@
       "symbol": "PRT",
       "category": "country",
       "metricLabel": "Nominal GDP",
-      "valueUsd": 346639825142,
+      "valueUsd": 348643001618,
       "region": "Country",
       "notes": "World Bank latest annual GDP, 2025"
     },
@@ -684,7 +684,7 @@
       "symbol": "FIN",
       "category": "country",
       "metricLabel": "Nominal GDP",
-      "valueUsd": 317039368820,
+      "valueUsd": 318410038365,
       "region": "Country",
       "notes": "World Bank latest annual GDP, 2025"
     },
@@ -711,7 +711,7 @@
       "symbol": "KAZ",
       "category": "country",
       "metricLabel": "Nominal GDP",
-      "valueUsd": 306239209650,
+      "valueUsd": 306329810665,
       "region": "Country",
       "notes": "World Bank latest annual GDP, 2025"
     },
@@ -842,15 +842,6 @@
       "notes": "Public company valuation"
     },
     {
-      "name": "Iraq",
-      "symbol": "IRQ",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 254367293538,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
       "name": "Alibaba",
       "symbol": "BABA",
       "category": "company",
@@ -905,6 +896,15 @@
       "notes": "Public company valuation"
     },
     {
+      "name": "Iraq",
+      "symbol": "IRQ",
+      "category": "country",
+      "metricLabel": "Nominal GDP",
+      "valueUsd": 229225210892,
+      "region": "Country",
+      "notes": "World Bank latest annual GDP, 2025"
+    },
+    {
       "name": "Cisco",
       "symbol": "CSCO",
       "category": "company",
@@ -927,7 +927,7 @@
       "symbol": "QAT",
       "category": "country",
       "metricLabel": "Nominal GDP",
-      "valueUsd": 215559615385,
+      "valueUsd": 215559590920,
       "region": "Country",
       "notes": "World Bank latest annual GDP, 2025"
     },
@@ -1008,7 +1008,7 @@
       "symbol": "MAR",
       "category": "country",
       "metricLabel": "Nominal GDP",
-      "valueUsd": 182374250612,
+      "valueUsd": 183972813707,
       "region": "Country",
       "notes": "World Bank latest annual GDP, 2025"
     },
@@ -1035,16 +1035,7 @@
       "symbol": "USDT",
       "category": "asset",
       "metricLabel": "Market cap",
-      "valueUsd": 171711354320,
-      "region": "Global",
-      "notes": "CoinGecko crypto market cap"
-    },
-    {
-      "name": "Ethereum",
-      "symbol": "ETH",
-      "category": "asset",
-      "metricLabel": "Market cap",
-      "valueUsd": 170864515716,
+      "valueUsd": 171585986457,
       "region": "Global",
       "notes": "CoinGecko crypto market cap"
     },
@@ -1065,6 +1056,15 @@
       "valueUsd": 165000000000,
       "region": "Germany",
       "notes": "Public company valuation"
+    },
+    {
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "category": "asset",
+      "metricLabel": "Market cap",
+      "valueUsd": 160699588401,
+      "region": "Global",
+      "notes": "CoinGecko crypto market cap"
     },
     {
       "name": "Morgan Stanley",
@@ -1188,7 +1188,7 @@
       "symbol": "USDC",
       "category": "asset",
       "metricLabel": "Market cap",
-      "valueUsd": 68985233864,
+      "valueUsd": 69003675517,
       "region": "Global",
       "notes": "CoinGecko crypto market cap"
     },
@@ -1197,7 +1197,7 @@
       "symbol": "BNB",
       "category": "asset",
       "metricLabel": "Market cap",
-      "valueUsd": 57106577891,
+      "valueUsd": 54874073435,
       "region": "Global",
       "notes": "CoinGecko crypto market cap"
     },
@@ -1206,7 +1206,7 @@
       "symbol": "XRP",
       "category": "asset",
       "metricLabel": "Market cap",
-      "valueUsd": 47404954830,
+      "valueUsd": 45664543519,
       "region": "Global",
       "notes": "CoinGecko crypto market cap"
     },
@@ -1215,7 +1215,7 @@
       "symbol": "SOL",
       "category": "asset",
       "metricLabel": "Market cap",
-      "valueUsd": 33072234350,
+      "valueUsd": 31605694937,
       "region": "Global",
       "notes": "CoinGecko crypto market cap"
     },
@@ -1224,7 +1224,7 @@
       "symbol": "TRX",
       "category": "asset",
       "metricLabel": "Market cap",
-      "valueUsd": 26562635169,
+      "valueUsd": 26511562081,
       "region": "Global",
       "notes": "CoinGecko crypto market cap"
     },
@@ -1233,7 +1233,7 @@
       "symbol": "DOGE",
       "category": "asset",
       "metricLabel": "Market cap",
-      "valueUsd": 7024824402,
+      "valueUsd": 6715889418,
       "region": "Global",
       "notes": "CoinGecko crypto market cap"
     },
@@ -1242,7 +1242,7 @@
       "symbol": "LINK",
       "category": "asset",
       "metricLabel": "Market cap",
-      "valueUsd": 5391594487,
+      "valueUsd": 5178303145,
       "region": "Global",
       "notes": "CoinGecko crypto market cap"
     },
@@ -1251,7 +1251,7 @@
       "symbol": "ADA",
       "category": "asset",
       "metricLabel": "Market cap",
-      "valueUsd": 4558603750,
+      "valueUsd": 4409206445,
       "region": "Global",
       "notes": "CoinGecko crypto market cap"
     },
@@ -1260,7 +1260,7 @@
       "symbol": "BCH",
       "category": "asset",
       "metricLabel": "Market cap",
-      "valueUsd": 3645181442,
+      "valueUsd": 3544008379,
       "region": "Global",
       "notes": "CoinGecko crypto market cap"
     },
@@ -1269,7 +1269,7 @@
       "symbol": "AVAX",
       "category": "asset",
       "metricLabel": "Market cap",
-      "valueUsd": 2495309370,
+      "valueUsd": 2447167445,
       "region": "Global",
       "notes": "CoinGecko crypto market cap"
     },
@@ -1278,7 +1278,7 @@
       "symbol": "SHIB",
       "category": "asset",
       "metricLabel": "Market cap",
-      "valueUsd": 1853023130,
+      "valueUsd": 1787880150,
       "region": "Global",
       "notes": "CoinGecko crypto market cap"
     },
@@ -1287,7 +1287,7 @@
       "symbol": "DOT",
       "category": "asset",
       "metricLabel": "Market cap",
-      "valueUsd": 945843990,
+      "valueUsd": 895742293,
       "region": "Global",
       "notes": "CoinGecko crypto market cap"
     }
