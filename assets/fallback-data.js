@@ -1,18 +1,11 @@
 window.WWR_FALLBACK_PAYLOAD = {
-  "updatedAt": "2026-12-17T14:27:00.640799+00:00",
+  "updatedAt": "2026-12-18T13:59:36.504544+00:00",
   "currency": "USD",
-  "sourceStatus": "ok",
-  "sourceErrors": [],
+  "sourceStatus": "partial",
+  "sourceErrors": [
+    "build_countries: The read operation timed out"
+  ],
   "entries": [
-    {
-      "name": "United States",
-      "symbol": "USA",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 30769700000000,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
     {
       "name": "Gold",
       "symbol": "XAU",
@@ -21,60 +14,6 @@ window.WWR_FALLBACK_PAYLOAD = {
       "valueUsd": 22700000000000,
       "region": "Global",
       "notes": "Manual estimate until a commodity data source is configured"
-    },
-    {
-      "name": "China",
-      "symbol": "CHN",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 19498039388043,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
-      "name": "Germany",
-      "symbol": "DEU",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 5118495916655,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
-      "name": "Japan",
-      "symbol": "JPN",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 4435162999977,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
-      "name": "United Kingdom",
-      "symbol": "GBR",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 4008819486937,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
-      "name": "India",
-      "symbol": "IND",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 3908963178796,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
-      "name": "France",
-      "symbol": "FRA",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 3379842729587,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
     },
     {
       "name": "Apple",
@@ -104,33 +43,6 @@ window.WWR_FALLBACK_PAYLOAD = {
       "notes": "Public company valuation"
     },
     {
-      "name": "Italy",
-      "symbol": "ITA",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 2559414630840,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
-      "name": "Canada",
-      "symbol": "CAN",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 2321181506742,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
-      "name": "Brazil",
-      "symbol": "BRA",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 2279920092492,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
       "name": "Alphabet",
       "symbol": "GOOGL",
       "category": "company",
@@ -149,15 +61,6 @@ window.WWR_FALLBACK_PAYLOAD = {
       "notes": "Public company valuation"
     },
     {
-      "name": "Spain",
-      "symbol": "ESP",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 1909685061758,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
       "name": "Silver",
       "symbol": "XAG",
       "category": "asset",
@@ -165,33 +68,6 @@ window.WWR_FALLBACK_PAYLOAD = {
       "valueUsd": 1900000000000,
       "region": "Global",
       "notes": "Manual estimate until a commodity data source is configured"
-    },
-    {
-      "name": "Korea, Rep.",
-      "symbol": "KOR",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 1881747723984,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
-      "name": "Mexico",
-      "symbol": "MEX",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 1835039399230,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
-      "name": "Australia",
-      "symbol": "AUS",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 1804898443664,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
     },
     {
       "name": "Saudi Aramco",
@@ -203,33 +79,6 @@ window.WWR_FALLBACK_PAYLOAD = {
       "notes": "Public company valuation"
     },
     {
-      "name": "Turkiye",
-      "symbol": "TUR",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 1602859554620,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
-      "name": "Indonesia",
-      "symbol": "IDN",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 1445642584145,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
-      "name": "Netherlands",
-      "symbol": "NLD",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 1322734530825,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
       "name": "Meta Platforms",
       "symbol": "META",
       "category": "company",
@@ -237,33 +86,6 @@ window.WWR_FALLBACK_PAYLOAD = {
       "valueUsd": 1320000000000,
       "region": "United States",
       "notes": "Public company valuation"
-    },
-    {
-      "name": "Saudi Arabia",
-      "symbol": "SAU",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 1273554666667,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
-      "name": "Switzerland",
-      "symbol": "CHE",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 1043529899251,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
-      "name": "Poland",
-      "symbol": "POL",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 1041178199053,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
     },
     {
       "name": "Berkshire Hathaway",
@@ -275,15 +97,6 @@ window.WWR_FALLBACK_PAYLOAD = {
       "notes": "Public company valuation"
     },
     {
-      "name": "Bitcoin",
-      "symbol": "BTC",
-      "category": "asset",
-      "metricLabel": "Market cap",
-      "valueUsd": 910138875785,
-      "region": "Global",
-      "notes": "CoinGecko crypto market cap"
-    },
-    {
       "name": "TSMC",
       "symbol": "TSM",
       "category": "company",
@@ -291,6 +104,15 @@ window.WWR_FALLBACK_PAYLOAD = {
       "valueUsd": 890000000000,
       "region": "Taiwan",
       "notes": "Public company valuation"
+    },
+    {
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "category": "asset",
+      "metricLabel": "Market cap",
+      "valueUsd": 885764900552,
+      "region": "Global",
+      "notes": "CoinGecko crypto market cap"
     },
     {
       "name": "Eli Lilly",
@@ -311,15 +133,6 @@ window.WWR_FALLBACK_PAYLOAD = {
       "notes": "Public company valuation"
     },
     {
-      "name": "Belgium",
-      "symbol": "BEL",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 725466462860,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
       "name": "Tesla",
       "symbol": "TSLA",
       "category": "company",
@@ -329,33 +142,6 @@ window.WWR_FALLBACK_PAYLOAD = {
       "notes": "Public company valuation"
     },
     {
-      "name": "Argentina",
-      "symbol": "ARG",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 685206867644,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
-      "name": "Ireland",
-      "symbol": "IRL",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 680748080792,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
-      "name": "Sweden",
-      "symbol": "SWE",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 676540484618,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
       "name": "JPMorgan Chase",
       "symbol": "JPM",
       "category": "company",
@@ -363,51 +149,6 @@ window.WWR_FALLBACK_PAYLOAD = {
       "valueUsd": 620000000000,
       "region": "United States",
       "notes": "Public company valuation"
-    },
-    {
-      "name": "Israel",
-      "symbol": "ISR",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 616594871569,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
-      "name": "United Arab Emirates",
-      "symbol": "ARE",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 614398363861,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
-      "name": "Singapore",
-      "symbol": "SGP",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 603869516999,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
-      "name": "Austria",
-      "symbol": "AUT",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 585552838971,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
-      "name": "Thailand",
-      "symbol": "THA",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 576949980155,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
     },
     {
       "name": "Walmart",
@@ -428,15 +169,6 @@ window.WWR_FALLBACK_PAYLOAD = {
       "notes": "Public company valuation"
     },
     {
-      "name": "Norway",
-      "symbol": "NOR",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 530755719439,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
       "name": "Novo Nordisk",
       "symbol": "NVO",
       "category": "company",
@@ -444,15 +176,6 @@ window.WWR_FALLBACK_PAYLOAD = {
       "valueUsd": 520000000000,
       "region": "Denmark",
       "notes": "Public company valuation"
-    },
-    {
-      "name": "Viet Nam",
-      "symbol": "VNM",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 514697215172,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
     },
     {
       "name": "Tencent",
@@ -473,51 +196,6 @@ window.WWR_FALLBACK_PAYLOAD = {
       "notes": "Public company valuation"
     },
     {
-      "name": "Philippines",
-      "symbol": "PHL",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 487086127339,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
-      "name": "Malaysia",
-      "symbol": "MYS",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 472730756807,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
-      "name": "Denmark",
-      "symbol": "DNK",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 470948359667,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
-      "name": "Colombia",
-      "symbol": "COL",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 457095462916,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
-      "name": "Bangladesh",
-      "symbol": "BGD",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 456319229256,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
       "name": "Mastercard",
       "symbol": "MA",
       "category": "company",
@@ -525,24 +203,6 @@ window.WWR_FALLBACK_PAYLOAD = {
       "valueUsd": 455000000000,
       "region": "United States",
       "notes": "Public company valuation"
-    },
-    {
-      "name": "South Africa",
-      "symbol": "ZAF",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 449658292724,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
-      "name": "Romania",
-      "symbol": "ROU",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 431700170005,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
     },
     {
       "name": "Oracle",
@@ -563,15 +223,6 @@ window.WWR_FALLBACK_PAYLOAD = {
       "notes": "Public company valuation"
     },
     {
-      "name": "Pakistan",
-      "symbol": "PAK",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 408629049469,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
       "name": "Costco",
       "symbol": "COST",
       "category": "company",
@@ -579,15 +230,6 @@ window.WWR_FALLBACK_PAYLOAD = {
       "valueUsd": 395000000000,
       "region": "United States",
       "notes": "Public company valuation"
-    },
-    {
-      "name": "Czechia",
-      "symbol": "CZE",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 391026962800,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
     },
     {
       "name": "Johnson & Johnson",
@@ -617,15 +259,6 @@ window.WWR_FALLBACK_PAYLOAD = {
       "notes": "Public company valuation"
     },
     {
-      "name": "Egypt, Arab Rep.",
-      "symbol": "EGY",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 365254631391,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
       "name": "Home Depot",
       "symbol": "HD",
       "category": "company",
@@ -633,24 +266,6 @@ window.WWR_FALLBACK_PAYLOAD = {
       "valueUsd": 360000000000,
       "region": "United States",
       "notes": "Public company valuation"
-    },
-    {
-      "name": "Chile",
-      "symbol": "CHL",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 357371159575,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
-      "name": "Portugal",
-      "symbol": "PRT",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 348643001618,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
     },
     {
       "name": "Bank of America",
@@ -662,15 +277,6 @@ window.WWR_FALLBACK_PAYLOAD = {
       "notes": "Public company valuation"
     },
     {
-      "name": "Peru",
-      "symbol": "PER",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 334854659182,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
       "name": "Merck",
       "symbol": "MRK",
       "category": "company",
@@ -678,15 +284,6 @@ window.WWR_FALLBACK_PAYLOAD = {
       "valueUsd": 325000000000,
       "region": "United States",
       "notes": "Public company valuation"
-    },
-    {
-      "name": "Finland",
-      "symbol": "FIN",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 318410038365,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
     },
     {
       "name": "ICBC",
@@ -707,15 +304,6 @@ window.WWR_FALLBACK_PAYLOAD = {
       "notes": "Public company valuation"
     },
     {
-      "name": "Kazakhstan",
-      "symbol": "KAZ",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 306329810665,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
       "name": "Nestle",
       "symbol": "NSRGY",
       "category": "company",
@@ -734,15 +322,6 @@ window.WWR_FALLBACK_PAYLOAD = {
       "notes": "Public company valuation"
     },
     {
-      "name": "Nigeria",
-      "symbol": "NGA",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 290794361542,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
       "name": "Netflix",
       "symbol": "NFLX",
       "category": "company",
@@ -752,15 +331,6 @@ window.WWR_FALLBACK_PAYLOAD = {
       "notes": "Public company valuation"
     },
     {
-      "name": "Algeria",
-      "symbol": "DZA",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 287031225988,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
       "name": "LVMH",
       "symbol": "MC.PA",
       "category": "company",
@@ -768,15 +338,6 @@ window.WWR_FALLBACK_PAYLOAD = {
       "valueUsd": 285000000000,
       "region": "France",
       "notes": "Public company valuation"
-    },
-    {
-      "name": "Greece",
-      "symbol": "GRC",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 280635521324,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
     },
     {
       "name": "SAP",
@@ -815,15 +376,6 @@ window.WWR_FALLBACK_PAYLOAD = {
       "notes": "Public company valuation"
     },
     {
-      "name": "New Zealand",
-      "symbol": "NZL",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 264057413740,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
       "name": "AMD",
       "symbol": "AMD",
       "category": "company",
@@ -849,15 +401,6 @@ window.WWR_FALLBACK_PAYLOAD = {
       "valueUsd": 250000000000,
       "region": "China",
       "notes": "Public company valuation"
-    },
-    {
-      "name": "Hungary",
-      "symbol": "HUN",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 246490213513,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
     },
     {
       "name": "Salesforce",
@@ -896,15 +439,6 @@ window.WWR_FALLBACK_PAYLOAD = {
       "notes": "Public company valuation"
     },
     {
-      "name": "Iraq",
-      "symbol": "IRQ",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 229225210892,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
       "name": "Cisco",
       "symbol": "CSCO",
       "category": "company",
@@ -923,15 +457,6 @@ window.WWR_FALLBACK_PAYLOAD = {
       "notes": "Public company valuation"
     },
     {
-      "name": "Qatar",
-      "symbol": "QAT",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 215559590920,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
       "name": "McDonald's",
       "symbol": "MCD",
       "category": "company",
@@ -939,15 +464,6 @@ window.WWR_FALLBACK_PAYLOAD = {
       "valueUsd": 215000000000,
       "region": "United States",
       "notes": "Public company valuation"
-    },
-    {
-      "name": "Ukraine",
-      "symbol": "UKR",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 214233312784,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
     },
     {
       "name": "Toyota",
@@ -1004,15 +520,6 @@ window.WWR_FALLBACK_PAYLOAD = {
       "notes": "Public company valuation"
     },
     {
-      "name": "Morocco",
-      "symbol": "MAR",
-      "category": "country",
-      "metricLabel": "Nominal GDP",
-      "valueUsd": 183972813707,
-      "region": "Country",
-      "notes": "World Bank latest annual GDP, 2025"
-    },
-    {
       "name": "General Electric",
       "symbol": "GE",
       "category": "company",
@@ -1020,15 +527,6 @@ window.WWR_FALLBACK_PAYLOAD = {
       "valueUsd": 180000000000,
       "region": "United States",
       "notes": "Public company valuation"
-    },
-    {
-      "name": "Ethereum",
-      "symbol": "ETH",
-      "category": "asset",
-      "metricLabel": "Market cap",
-      "valueUsd": 176029347300,
-      "region": "Global",
-      "notes": "CoinGecko crypto market cap"
     },
     {
       "name": "Qualcomm",
@@ -1040,11 +538,20 @@ window.WWR_FALLBACK_PAYLOAD = {
       "notes": "Public company valuation"
     },
     {
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "category": "asset",
+      "metricLabel": "Market cap",
+      "valueUsd": 174335335498,
+      "region": "Global",
+      "notes": "CoinGecko crypto market cap"
+    },
+    {
       "name": "Tether",
       "symbol": "USDT",
       "category": "asset",
       "metricLabel": "Market cap",
-      "valueUsd": 171579993735,
+      "valueUsd": 171555052931,
       "region": "Global",
       "notes": "CoinGecko crypto market cap"
     },
@@ -1188,7 +695,7 @@ window.WWR_FALLBACK_PAYLOAD = {
       "symbol": "USDC",
       "category": "asset",
       "metricLabel": "Market cap",
-      "valueUsd": 69106485215,
+      "valueUsd": 69190579327,
       "region": "Global",
       "notes": "CoinGecko crypto market cap"
     },
@@ -1197,7 +704,7 @@ window.WWR_FALLBACK_PAYLOAD = {
       "symbol": "BNB",
       "category": "asset",
       "metricLabel": "Market cap",
-      "valueUsd": 57242289946,
+      "valueUsd": 56428607875,
       "region": "Global",
       "notes": "CoinGecko crypto market cap"
     },
@@ -1206,7 +713,7 @@ window.WWR_FALLBACK_PAYLOAD = {
       "symbol": "XRP",
       "category": "asset",
       "metricLabel": "Market cap",
-      "valueUsd": 48202258542,
+      "valueUsd": 47855779503,
       "region": "Global",
       "notes": "CoinGecko crypto market cap"
     },
@@ -1215,7 +722,7 @@ window.WWR_FALLBACK_PAYLOAD = {
       "symbol": "SOL",
       "category": "asset",
       "metricLabel": "Market cap",
-      "valueUsd": 33793935450,
+      "valueUsd": 32626752834,
       "region": "Global",
       "notes": "CoinGecko crypto market cap"
     },
@@ -1224,7 +731,7 @@ window.WWR_FALLBACK_PAYLOAD = {
       "symbol": "TRX",
       "category": "asset",
       "metricLabel": "Market cap",
-      "valueUsd": 26554053144,
+      "valueUsd": 26666410612,
       "region": "Global",
       "notes": "CoinGecko crypto market cap"
     },
@@ -1233,7 +740,7 @@ window.WWR_FALLBACK_PAYLOAD = {
       "symbol": "DOGE",
       "category": "asset",
       "metricLabel": "Market cap",
-      "valueUsd": 7191143549,
+      "valueUsd": 7136264473,
       "region": "Global",
       "notes": "CoinGecko crypto market cap"
     },
@@ -1242,7 +749,7 @@ window.WWR_FALLBACK_PAYLOAD = {
       "symbol": "LINK",
       "category": "asset",
       "metricLabel": "Market cap",
-      "valueUsd": 5732719127,
+      "valueUsd": 5767707189,
       "region": "Global",
       "notes": "CoinGecko crypto market cap"
     },
@@ -1251,7 +758,7 @@ window.WWR_FALLBACK_PAYLOAD = {
       "symbol": "ADA",
       "category": "asset",
       "metricLabel": "Market cap",
-      "valueUsd": 4786557467,
+      "valueUsd": 4721136192,
       "region": "Global",
       "notes": "CoinGecko crypto market cap"
     },
@@ -1260,7 +767,7 @@ window.WWR_FALLBACK_PAYLOAD = {
       "symbol": "BCH",
       "category": "asset",
       "metricLabel": "Market cap",
-      "valueUsd": 3685251449,
+      "valueUsd": 3466348401,
       "region": "Global",
       "notes": "CoinGecko crypto market cap"
     },
@@ -1269,7 +776,7 @@ window.WWR_FALLBACK_PAYLOAD = {
       "symbol": "AVAX",
       "category": "asset",
       "metricLabel": "Market cap",
-      "valueUsd": 2650991386,
+      "valueUsd": 2606695007,
       "region": "Global",
       "notes": "CoinGecko crypto market cap"
     },
@@ -1278,7 +785,7 @@ window.WWR_FALLBACK_PAYLOAD = {
       "symbol": "SHIB",
       "category": "asset",
       "metricLabel": "Market cap",
-      "valueUsd": 1874683330,
+      "valueUsd": 1844868208,
       "region": "Global",
       "notes": "CoinGecko crypto market cap"
     },
@@ -1287,7 +794,7 @@ window.WWR_FALLBACK_PAYLOAD = {
       "symbol": "DOT",
       "category": "asset",
       "metricLabel": "Market cap",
-      "valueUsd": 974951093,
+      "valueUsd": 970446368,
       "region": "Global",
       "notes": "CoinGecko crypto market cap"
     }
